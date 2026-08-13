@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+title: "EVE-classifier: detection, classification and comparative analysis of endogenous viral elements in mosquito genomes"
+message: "If you use this software, please cite both the software and the associated paper."
+type: software
+authors:
+  - family-names: Palatini
+    given-names: Umberto
+    orcid: "https://orcid.org/0000-0002-2435-2655"
+    affiliation: "Laboratory of Neurogenetics and Behavior, The Rockefeller University; Howard Hughes Medical Institute"
+license: MIT
+# TODO AT RELEASE: set `version` and `date-released` to the tagged release that
+# Zenodo archives. They are omitted rather than guessed, because asserting a
+# release that has not happened is worse than asserting nothing.
+keywords:
+  - endogenous viral elements
+  - EVE
+  - nrEVE
+  - mosquito
+  - comparative genomics
+  - virus
+  - transposable elements
+abstract: >-
+  A two-part pipeline for endogenous viral elements (EVEs) in mosquito genomes.
+  The detection half consolidates a preliminary EEfinder similarity screen into
+  distinct integration events, re-validates them by BLASTX against curated viral
+  protein databases, assigns taxonomy from the best hit, and annotates each
+  candidate's genomic context against gene, exon and transposable-element
+  tracks. The analysis half applies an explicit, threshold-swept overlap filter
+  to define a high-confidence EVE set, summarises EVEs within and across
+  species, and runs the burden (negative-binomial pairwise rate ratio) and
+  composition (Monte-Carlo chi-square, diversity, ordination) statistics.

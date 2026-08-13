@@ -1,0 +1,25 @@
+{
+  "upload_type": "software",
+  "title": "EVE-classifier: detection, classification and comparative analysis of endogenous viral elements in mosquito genomes",
+  "license": "MIT",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Palatini, Umberto",
+      "orcid": "0000-0002-2435-2655",
+      "affiliation": "Laboratory of Neurogenetics and Behavior, The Rockefeller University; Howard Hughes Medical Institute"
+    }
+  ],
+  "keywords": [
+    "endogenous viral elements",
+    "EVE",
+    "nrEVE",
+    "mosquito",
+    "comparative genomics",
+    "virus",
+    "transposable elements",
+    "Aedes",
+    "Culicidae"
+  ],
+  "description": "<p>A two-part pipeline for endogenous viral elements (EVEs) in mosquito genomes, used for the EVE section of the accompanying paper.</p><p><strong>Detection.</strong> Consolidates a preliminary EEfinder protein-similarity screen into distinct integration events (overlapping candidates collapsed to the longest; candidates within 30 bp merged only when they share a preliminary viral genus), re-validates each merged region by BLASTX against curated viral protein databases, assigns taxonomy from the resulting hit, and annotates genomic context against gene, exon and RepeatMasker transposable-element tracks.</p><p><strong>Analysis.</strong> Applies an explicit, threshold-swept overlap filter (a candidate is removed if it overlaps an annotated TE, or a characterized coding exon, by more than T%; T = 10/30/50, primary 30) to define a high-confidence EVE set; summarises EVEs within and across species with genome-size normalisation; and computes burden (pairwise negative-binomial rate ratio, blocking on viral group) and composition (Monte-Carlo chi-square with standardized residuals, Shannon/Simpson diversity, Bray-Curtis ordination) statistics.</p><p>Note that EEfinder's reverse-similarity filter is deliberately omitted, because it also discards genuine host-like EVEs; the overlap filter replaces it. The TE criterion is positional rather than sequence-level and over-removes authentic EVEs in TE-dense regions, so results are reported across thresholds and against the unfiltered set. See the repository README files for full documentation.</p>"
+}

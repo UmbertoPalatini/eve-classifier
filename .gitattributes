@@ -1,0 +1,20 @@
+# Normalise line endings.
+#
+# These scripts run on Linux/WSL and on HPC. If Git checks them out with CRLF
+# (the Windows default), bash fails with errors like
+#   "$'\r': command not found"
+# and Python shebangs break. Force LF for everything executable or textual.
+* text=auto eol=lf
+
+*.sh    text eol=lf
+*.py    text eol=lf
+*.R     text eol=lf
+*.tsv   text eol=lf
+*.yml   text eol=lf
+*.cff   text eol=lf
+*.md    text eol=lf
+
+# Binary formats, should Git ever see them here
+*.png   binary
+*.pdf   binary
+*.xlsx  binary

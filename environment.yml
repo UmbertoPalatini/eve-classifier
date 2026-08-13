@@ -1,0 +1,30 @@
+# Conda environment for EVE-classifier (bash + Python steps).
+#
+# The R statistics and figure scripts are NOT covered here -- see
+# analysis/README.md for the R package list.
+#
+# No tool version was pinned during development of this pipeline. If you know
+# the exact bedtools/BLAST+ versions used to produce results you intend to
+# publish (e.g. from HPC module logs), pin them here (e.g. bedtools=2.31.1,
+# blast=2.14.1) before archiving/citing this environment.
+#
+# The published analysis was developed against pandas 1.x/2.x and re-run under
+# pandas 3.0; see the pandas note in analysis/README.md.
+name: eve-classifier
+channels:
+  - bioconda
+  - conda-forge
+  - defaults
+dependencies:
+  - python>=3.9
+  # detection + analysis
+  - pandas
+  - numpy
+  - bedtools
+  - blast
+  # gawk: 1_tax_to_merged_bed_v4.sh uses length() on arrays, which POSIX awk
+  # lacks. The script checks for this and stops if the available awk cannot.
+  - gawk
+  # plotting (SumEVEs_CrossSpecies_v4.py)
+  - matplotlib-base
+  - seaborn
