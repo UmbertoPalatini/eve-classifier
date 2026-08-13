@@ -119,7 +119,7 @@ conda activate eve-classifier
 This covers the bash and Python steps. The statistics and figure scripts need
 **R ≥ 4.4** with `MASS`, `vegan`, `emmeans`, `ggplot2`, `patchwork`, `ggrepel`,
 `dplyr`, `tidyr`, `readr`, `stringr`, `tibble`, `openxlsx`, `scales` and
-`svglite` — see [analysis/README.md](analysis/README.md#requirements).
+`svglite`, see [analysis/README.md](analysis/README.md#requirements).
 
 
 ## Not included
@@ -127,11 +127,11 @@ This covers the bash and Python steps. The statistics and figure scripts need
 - **The viral protein database.** The curated set used in the paper (12,494
   viral species, NCBI Virus, January 2025, partitioned into six higher-order
   viral groups) is too large to version here. It is not currently itemised in
-  the paper's data-availability list — **it should be deposited alongside the
+  the paper's data-availability list. **it should be deposited alongside the
   other data, since the detection step cannot be reproduced without it.**
 - **Genome assemblies and annotations.** All are public; accessions are listed
   in the paper and in [analysis/README.md](analysis/README.md#species-set).
-- **EEfinder itself** — see [WallauBioinfo/EEfinder](https://github.com/WallauBioinfo/EEfinder).
+- **EEfinder itself**: see [WallauBioinfo/EEfinder](https://github.com/WallauBioinfo/EEfinder).
 - **Intermediate and result files.** Regenerate them with the scripts here; the
   published tables are in the paper's data archive.
 
@@ -157,10 +157,10 @@ DOI will be added here on publication.
 If you use this code, please cite the associated paper (details on publication),
 together with the tools it depends on:
 
-- **EEfinder** — Dias, Dezordi & Wallau (2024) *Comput Struct Biotechnol J*
+- **EEfinder**: Dias, Dezordi & Wallau (2024) *Comput Struct Biotechnol J*
   23:3662–3668. doi:10.1016/j.csbj.2024.10.012
-- **BLAST+** — Camacho *et al.* (2009) *BMC Bioinformatics* 10:421.
-- **bedtools** — Quinlan & Hall (2010) *Bioinformatics* 26:841–842.
+- **BLAST+**: Camacho *et al.* (2009) *BMC Bioinformatics* 10:421.
+- **bedtools**: Quinlan & Hall (2010) *Bioinformatics* 26:841–842.
 - **vegan**, **MASS**, **emmeans** for the statistics (see `analysis/README.md`).
 
 Machine-readable metadata is in [CITATION.cff](CITATION.cff).
@@ -168,4 +168,4 @@ Machine-readable metadata is in [CITATION.cff](CITATION.cff).
 
 ## License
 
-MIT License — see [LICENSE](LICENSE).
+MIT License, see [LICENSE](LICENSE).
